@@ -64,6 +64,13 @@
             <artifactId>h2</artifactId>
             <scope>runtime</scope>
         </dependency>
+        <!-- Servlet API 依赖（仅编译时需要，运行时由容器提供） -->
+        <dependency>
+            <groupId>javax.servlet</groupId>
+            <artifactId>javax.servlet-api</artifactId>
+            <version>3.1.0</version> <!-- 版本可选：3.0.1、4.0.1等，根据需求选择 -->
+            <scope>provided</scope> <!-- 表示运行时由Tomcat等容器提供，避免冲突 -->
+        </dependency>
     </dependencies>
 
     <build>

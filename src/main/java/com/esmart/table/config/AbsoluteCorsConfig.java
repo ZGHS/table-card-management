@@ -23,9 +23,10 @@ public class AbsoluteCorsConfig {
         config.addAllowedMethod("PUT");
         config.addAllowedMethod("DELETE");
         config.addAllowedMethod("OPTIONS");
-        config.addAllowedHeader("Content-Type");
-        config.addAllowedHeader("Authorization");
-        config.addAllowedHeader("Accept");
+//        config.addAllowedHeader("Content-Type");
+//        config.addAllowedHeader("Authorization");
+//        config.addAllowedHeader("Accept");
+        config.addAllowedHeader("*");
         config.setAllowCredentials(true);
         config.setMaxAge(3600L);
 
